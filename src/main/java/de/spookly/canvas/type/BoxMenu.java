@@ -24,8 +24,10 @@
 package de.spookly.canvas.type;
 
 import net.kyori.adventure.text.Component;
-import org.bukkit.event.inventory.InventoryType;
+
 import de.spookly.canvas.Menu;
+
+import org.bukkit.event.inventory.InventoryType;
 
 /**
  * Represents a Menu backed by an instance of Inventory in the shape of a box.

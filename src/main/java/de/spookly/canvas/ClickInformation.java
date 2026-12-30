@@ -26,6 +26,7 @@ package de.spookly.canvas;
 import java.util.Objects;
 
 import de.spookly.canvas.slot.Slot;
+
 import org.bukkit.entity.Player;
 import org.bukkit.event.Event;
 import org.bukkit.event.inventory.*;

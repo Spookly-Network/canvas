@@ -27,10 +27,11 @@ import java.util.Collection;
 import java.util.List;
 import java.util.Optional;
 
+import net.kyori.adventure.text.Component;
+
 import de.spookly.canvas.mask.Mask;
 import de.spookly.canvas.slot.Slot;
 
-import net.kyori.adventure.text.Component;
 import org.bukkit.entity.Player;
 import org.bukkit.event.Event;
 import org.bukkit.event.inventory.InventoryAction;

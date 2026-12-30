@@ -23,9 +23,9 @@
 
 package de.spookly.canvas.mask;
 
-import de.spookly.canvas.Menu;
-
 import java.util.Collection;
+
+import de.spookly.canvas.Menu;
 
 /**
  * A basic inventory position mask.

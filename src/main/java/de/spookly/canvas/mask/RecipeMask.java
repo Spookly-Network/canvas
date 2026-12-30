@@ -23,15 +23,16 @@
 
 package de.spookly.canvas.mask;
 
-import org.bukkit.inventory.ItemStack;
-import org.bukkit.inventory.ShapedRecipe;
+import java.util.*;
+
 import de.spookly.canvas.Menu;
 import de.spookly.canvas.slot.Slot;
 import de.spookly.canvas.slot.SlotSettings;
 import de.spookly.canvas.template.ItemStackTemplate;
 import de.spookly.canvas.template.StaticItemTemplate;
 
-import java.util.*;
+import org.bukkit.inventory.ItemStack;
+import org.bukkit.inventory.ShapedRecipe;
 
 /**
  * A mask that accepts maps items to specific characters,

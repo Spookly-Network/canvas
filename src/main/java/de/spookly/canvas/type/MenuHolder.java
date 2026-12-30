@@ -23,12 +23,13 @@
 
 package de.spookly.canvas.type;
 
+import java.util.Objects;
+
+import de.spookly.canvas.Menu;
+
 import org.bukkit.entity.Player;
 import org.bukkit.inventory.Inventory;
 import org.bukkit.inventory.InventoryHolder;
-import de.spookly.canvas.Menu;
-
-import java.util.Objects;
 
 public class MenuHolder implements InventoryHolder {
 

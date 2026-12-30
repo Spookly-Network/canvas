@@ -23,9 +23,9 @@
 
 package de.spookly.canvas.type;
 
-import de.spookly.canvas.Menu;
-
 import net.kyori.adventure.text.Component;
+
+import de.spookly.canvas.Menu;
 
 /**
  * A menu that is backed by a chest inventory.

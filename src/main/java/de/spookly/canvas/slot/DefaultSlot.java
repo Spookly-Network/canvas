@@ -26,13 +26,13 @@ package de.spookly.canvas.slot;
 import java.util.List;
 import java.util.Objects;
 import java.util.Optional;
-
 import java.util.function.Supplier;
 
 import de.spookly.canvas.template.ItemStackTemplate;
 import de.spookly.canvas.template.StaticItemTemplate;
 import de.spookly.canvas.type.AbstractMenu;
 import de.spookly.canvas.type.MenuHolder;
+
 import org.bukkit.entity.Player;
 import org.bukkit.inventory.Inventory;
 import org.bukkit.inventory.ItemStack;

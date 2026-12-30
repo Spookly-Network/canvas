@@ -26,15 +26,19 @@ package de.spookly.canvas.type;
 import java.util.*;
 import java.util.stream.Collectors;
 
+import io.papermc.paper.adventure.PaperAdventure;
+import net.kyori.adventure.text.Component;
+
+import de.spookly.canvas.ArrayIterator;
 import de.spookly.canvas.Menu;
 import de.spookly.canvas.mask.Mask;
+import de.spookly.canvas.slot.DefaultSlot;
 import de.spookly.canvas.slot.Slot;
+
 import net.minecraft.network.protocol.game.ClientboundOpenScreenPacket;
 import net.minecraft.server.level.ServerPlayer;
 import net.minecraft.world.inventory.AbstractContainerMenu;
 
-import io.papermc.paper.adventure.PaperAdventure;
-import net.kyori.adventure.text.Component;
 import org.bukkit.Bukkit;
 import org.bukkit.craftbukkit.entity.CraftPlayer;
 import org.bukkit.entity.Player;
@@ -42,8 +46,6 @@ import org.bukkit.event.inventory.InventoryType;
 import org.bukkit.inventory.Inventory;
 import org.bukkit.inventory.InventoryHolder;
 import org.bukkit.inventory.ItemStack;
-import de.spookly.canvas.ArrayIterator;
-import de.spookly.canvas.slot.DefaultSlot;
 
 /**
  * An abstract class that provides a skeletal implementation of the Menu 

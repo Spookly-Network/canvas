@@ -24,16 +24,16 @@
 package de.spookly.canvas.slot;
 
 import java.util.List;
+import java.util.Optional;
 import java.util.function.Supplier;
-import org.bukkit.entity.Player;
-import org.bukkit.inventory.ItemStack;
+
 import de.spookly.canvas.ClickInformation;
 import de.spookly.canvas.Menu;
 import de.spookly.canvas.template.ItemStackTemplate;
-
-import java.util.Optional;
-
 import de.spookly.canvas.template.StaticItemTemplate;
+
+import org.bukkit.entity.Player;
+import org.bukkit.inventory.ItemStack;
 
 /**
  * A slot is a position held by an Inventory that can be interacted with by users.

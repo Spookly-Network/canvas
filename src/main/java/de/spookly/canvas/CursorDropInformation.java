@@ -23,11 +23,11 @@
 
 package de.spookly.canvas;
 
+import java.util.Objects;
+
 import org.bukkit.event.Event;
 import org.bukkit.event.inventory.*;
 import org.bukkit.inventory.ItemStack;
-
-import java.util.Objects;
 
 /**
  * Information about a cursor drop event performed by a player.

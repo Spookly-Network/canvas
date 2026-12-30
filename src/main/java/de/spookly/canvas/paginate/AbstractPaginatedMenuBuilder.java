@@ -31,7 +31,7 @@ import de.spookly.canvas.mask.Mask;
 import de.spookly.canvas.slot.Slot;
 import de.spookly.canvas.template.ItemStackTemplate;
 import de.spookly.canvas.template.StaticItemTemplate;
-import org.bukkit.Bukkit;
+
 import org.bukkit.inventory.ItemStack;
 
 /**

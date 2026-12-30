@@ -27,6 +27,9 @@ import java.util.Map;
 
 import de.spookly.canvas.slot.ClickOptions;
 import de.spookly.canvas.slot.Slot;
+import de.spookly.canvas.type.AbstractMenu;
+import de.spookly.canvas.type.MenuHolder;
+
 import org.bukkit.Material;
 import org.bukkit.entity.Player;
 import org.bukkit.event.Event;
@@ -44,8 +47,6 @@ import org.bukkit.event.inventory.InventoryType;
 import org.bukkit.inventory.Inventory;
 import org.bukkit.inventory.InventoryView;
 import org.bukkit.inventory.ItemStack;
-import de.spookly.canvas.type.AbstractMenu;
-import de.spookly.canvas.type.MenuHolder;
 
 /**
  * A listener that maintains the required functions of Menus.

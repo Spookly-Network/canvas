@@ -23,10 +23,10 @@
 
 package de.spookly.canvas.template;
 
+import java.util.Objects;
+
 import org.bukkit.entity.Player;
 import org.bukkit.inventory.ItemStack;
-
-import java.util.Objects;
 
 /**
  * An itemstack template that will always return the same item.

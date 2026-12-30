@@ -23,8 +23,12 @@
 
 package de.spookly.canvas.paginate;
 
-import org.bukkit.Bukkit;
-import org.bukkit.inventory.ItemStack;
+import java.util.ArrayList;
+import java.util.Collection;
+import java.util.Iterator;
+import java.util.List;
+import java.util.function.Consumer;
+
 import de.spookly.canvas.Menu;
 import de.spookly.canvas.mask.Mask;
 import de.spookly.canvas.slot.Slot;
@@ -32,11 +36,7 @@ import de.spookly.canvas.slot.SlotSettings;
 import de.spookly.canvas.template.ItemStackTemplate;
 import de.spookly.canvas.template.StaticItemTemplate;
 
-import java.util.ArrayList;
-import java.util.Collection;
-import java.util.Iterator;
-import java.util.List;
-import java.util.function.Consumer;
+import org.bukkit.inventory.ItemStack;
 
 /**
  * Fluent builder to assist with creating series of Menus.

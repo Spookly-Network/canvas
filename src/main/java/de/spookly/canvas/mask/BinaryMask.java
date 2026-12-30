@@ -23,17 +23,18 @@
 
 package de.spookly.canvas.mask;
 
-import org.bukkit.inventory.ItemStack;
+import java.util.ArrayList;
+import java.util.Collections;
+import java.util.Iterator;
+import java.util.List;
+
 import de.spookly.canvas.Menu;
 import de.spookly.canvas.slot.Slot;
 import de.spookly.canvas.slot.SlotSettings;
 import de.spookly.canvas.template.ItemStackTemplate;
 import de.spookly.canvas.template.StaticItemTemplate;
 
-import java.util.ArrayList;
-import java.util.Collections;
-import java.util.Iterator;
-import java.util.List;
+import org.bukkit.inventory.ItemStack;
 
 /**
  * A mask that only considers values {@code 0} and {@code 1} in the
