@@ -4,7 +4,7 @@ plugins {
     id 'maven-publish'
     id "com.diffplug.spotless" version "6.20.0"
     // Check for new versions at https://plugins.gradle.org/plugin/io.papermc.paperweight.userdev
-    id "io.papermc.paperweight.userdev" version "1.7.1"
+    id "io.papermc.paperweight.userdev" version "2.0.0-beta.24"
 }
 
 group = 'de.spookly'
@@ -13,7 +13,7 @@ version project.version
 java {
     withSourcesJar()
     toolchain {
-        languageVersion.set(JavaLanguageVersion.of(21))
+        languageVersion.set(JavaLanguageVersion.of(25))
     }
 }
 
