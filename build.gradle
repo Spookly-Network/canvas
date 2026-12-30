@@ -1,0 +1,51 @@
+plugins {
+    id 'java'
+    id 'java-library'
+    id 'maven-publish'
+    id "com.diffplug.spotless" version "6.20.0"
+    // Check for new versions at https://plugins.gradle.org/plugin/io.papermc.paperweight.userdev
+    id "io.papermc.paperweight.userdev" version "1.7.1"
+}
+
+group = 'de.spookly'
+version project.version
+
+java {
+    withSourcesJar()
+    toolchain {
+        languageVersion.set(JavaLanguageVersion.of(21))
+    }
+}
+
+repositories {
+    mavenCentral()
+}
+
+dependencies {
+    //External API's
+    compileOnly 'org.jetbrains:annotations:' + project.jetbrains_annotations
+
+    //NMS / Paper-API
+    paperweight.paperDevBundle(project.paper_version)
+}
+
+spotless {
+    java {
+        removeUnusedImports()
+        importOrder('java', 'javax', '', 'de.spookly', 'net.minecraft', 'org.bukkit')
+        indentWithSpaces(4)
+        endWithNewline()
+    }
+}
+
+publishing {
+//    setupRepositories(repositories)
+    publications {
+        library(MavenPublication) {
+            pom {
+//                addPomMetadataInformation(project, pom)
+            }
+            from components.java
+        }
+    }
+}
